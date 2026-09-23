@@ -1,0 +1,7 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+PRODUCT.md
+DESIGN.md
+.DS_Store

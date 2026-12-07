@@ -1,0 +1,853 @@
+{
+  "schemaVersion": 1,
+  "villages": [
+    {
+      "id": "pesisir",
+      "slug": "pesisir",
+      "hero": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1800&q=85",
+      "name": "Kampung Pesisir",
+      "intro": {
+        "en": "Meet the people, landscapes, and everyday life of Kampung Pesisir.",
+        "id": "Di antara laut yang luas dan kehidupan yang dekat."
+      },
+      "links": [],
+      "access": [],
+      "groups": [
+        {
+          "name": "Kelompok Masyarakat Kampung Pesisir",
+          "type": {
+            "en": "Community livelihood group",
+            "id": "Kelompok usaha masyarakat"
+          },
+          "description": {
+            "en": "Working together through local knowledge, shared learning, and care for nature.",
+            "id": "Bekerja bersama melalui pengetahuan lokal, pembelajaran, dan kepedulian terhadap alam."
+          }
+        }
+      ],
+      "island": "Waigeo",
+      "region": "Raja Ampat",
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1800&q=85",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Landscapes and village life",
+            "id": "Bentang alam dan kehidupan kampung"
+          },
+          "inaturalistUrl": ""
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Explore the diversity of nature",
+            "id": "Jelajahi keragaman alam"
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations"
+        }
+      ],
+      "tourism": [
+        {
+          "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1800&q=85",
+          "title": {
+            "en": "A journey with the community",
+            "id": "Sehari di tepi laut"
+          },
+          "budget": {
+            "en": "Budget depends on group size, transport, and length of stay.",
+            "id": "Biaya mengikuti jumlah peserta, transportasi, dan lama kunjungan."
+          },
+          "amenities": {
+            "en": "Local guide and shared rest area.",
+            "id": "Pemandu lokal dan tempat istirahat bersama."
+          },
+          "transport": {
+            "en": "Arrange your transfer with the village team before travelling.",
+            "id": "Atur transfer bersama pengelola sebelum berangkat."
+          },
+          "cashAdvice": {
+            "en": "Bring enough Indonesian rupiah in small denominations.",
+            "id": "Siapkan uang tunai rupiah dalam pecahan kecil."
+          },
+          "description": {
+            "en": "Plan a visit with the village team and discover local landscapes and everyday life.",
+            "id": "Nikmati pagi di pantai dan berbincang dengan warga tentang keseharian nelayan. Perjalanan ditutup dengan hidangan kampung bersama pengelola lokal."
+          },
+          "accommodation": {
+            "en": "Ask the village team about available homestays.",
+            "id": "Tanyakan ketersediaan homestay kepada pengelola."
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Maya Lestari",
+          "role": {
+            "en": "Village coordinator",
+            "id": "Koordinator kampung"
+          },
+          "email": "pesisir@example.com",
+          "phone": "+62 000 0000 0000"
+        }
+      ],
+      "products": [
+        {
+          "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Coconut oil",
+            "id": "Minyak kelapa rumahan"
+          },
+          "description": {
+            "en": "Made and managed by community producers. Contact the village team for availability and ordering.",
+            "id": "Kelapa pilihan diolah dalam kelompok usaha keluarga. Dikemas dalam botol 250 ml dengan aroma kelapa yang khas untuk kebutuhan memasak."
+          },
+          "availability": {
+            "en": "Contact the producer for the latest harvest.",
+            "id": "Hubungi produsen untuk ketersediaan panen terbaru."
+          },
+          "environmentalBenefit": {
+            "en": "Local production that values natural resources and community livelihoods.",
+            "id": "Produksi lokal yang menghargai sumber daya alam dan penghidupan masyarakat."
+          }
+        }
+      ],
+      "narrative": {
+        "en": "Discover the stories and local knowledge that shape life in Kampung Pesisir. Community groups bring people together to care for their surroundings, share skills, and develop environmentally responsible livelihoods.",
+        "id": "Rumah-rumah kayu menghadap perairan tenang, tempat perahu kembali membawa hasil tangkapan pagi. Masyarakat mengelola perjalanan pesisir, menjaga pantai, dan memperkenalkan kehidupan bahari kepada pengunjung."
+      },
+      "coordinates": {
+        "latitude": -0.45,
+        "longitude": 130.72
+      },
+      "biodiversity": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Life around the village",
+            "id": "Kehidupan di sekitar kampung"
+          },
+          "description": {
+            "en": "Explore the plants, habitats, and wildlife that connect this community with its surroundings.",
+            "id": "Kenali tumbuhan, habitat, dan satwa yang menghubungkan masyarakat dengan lingkungannya."
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations",
+          "scientificName": ""
+        }
+      ],
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "rimba",
+      "slug": "rimba",
+      "hero": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+      "name": "Kampung Rimba",
+      "intro": {
+        "en": "Meet the people, landscapes, and everyday life of Kampung Rimba.",
+        "id": "Mengenal hutan dari mereka yang menjaganya."
+      },
+      "links": [],
+      "access": [],
+      "groups": [
+        {
+          "name": "Kelompok Masyarakat Kampung Rimba",
+          "type": {
+            "en": "Community livelihood group",
+            "id": "Kelompok usaha masyarakat"
+          },
+          "description": {
+            "en": "Working together through local knowledge, shared learning, and care for nature.",
+            "id": "Bekerja bersama melalui pengetahuan lokal, pembelajaran, dan kepedulian terhadap alam."
+          }
+        }
+      ],
+      "island": "Papua",
+      "region": "Kabupaten Sorong",
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Landscapes and village life",
+            "id": "Bentang alam dan kehidupan kampung"
+          },
+          "inaturalistUrl": ""
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Explore the diversity of nature",
+            "id": "Jelajahi keragaman alam"
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations"
+        }
+      ],
+      "tourism": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "A journey with the community",
+            "id": "Menyusuri jejak hutan"
+          },
+          "budget": {
+            "en": "Budget depends on group size, transport, and length of stay.",
+            "id": "Biaya mengikuti jumlah peserta, transportasi, dan lama kunjungan."
+          },
+          "amenities": {
+            "en": "Local guide and shared rest area.",
+            "id": "Pemandu lokal dan tempat istirahat bersama."
+          },
+          "transport": {
+            "en": "Arrange your transfer with the village team before travelling.",
+            "id": "Atur transfer bersama pengelola sebelum berangkat."
+          },
+          "cashAdvice": {
+            "en": "Bring enough Indonesian rupiah in small denominations.",
+            "id": "Siapkan uang tunai rupiah dalam pecahan kecil."
+          },
+          "description": {
+            "en": "Plan a visit with the village team and discover local landscapes and everyday life.",
+            "id": "Ikuti jalur hutan bersama pemandu kampung. Kenali pohon, dengarkan suara burung, dan singgah di sumber air yang dirawat bersama."
+          },
+          "accommodation": {
+            "en": "Ask the village team about available homestays.",
+            "id": "Tanyakan ketersediaan homestay kepada pengelola."
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Daniel Pratama",
+          "role": {
+            "en": "Village coordinator",
+            "id": "Koordinator kampung"
+          },
+          "email": "rimba@example.com",
+          "phone": "+62 000 0000 0000"
+        }
+      ],
+      "products": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Local tree seedlings",
+            "id": "Bibit pohon lokal"
+          },
+          "description": {
+            "en": "Made and managed by community producers. Contact the village team for availability and ordering.",
+            "id": "Bibit dirawat di persemaian masyarakat untuk kebutuhan kebun dan penghijauan. Pengelola membantu memilih tanaman sesuai kondisi lahan dan memberi petunjuk perawatan."
+          },
+          "availability": {
+            "en": "Contact the producer for the latest harvest.",
+            "id": "Hubungi produsen untuk ketersediaan panen terbaru."
+          },
+          "environmentalBenefit": {
+            "en": "Local production that values natural resources and community livelihoods.",
+            "id": "Produksi lokal yang menghargai sumber daya alam dan penghidupan masyarakat."
+          }
+        }
+      ],
+      "narrative": {
+        "en": "Discover the stories and local knowledge that shape life in Kampung Rimba. Community groups bring people together to care for their surroundings, share skills, and develop environmentally responsible livelihoods.",
+        "id": "Jalur setapak menghubungkan kebun keluarga dengan hutan di sekitar kampung. Pemandu lokal mengajak pengunjung mengenal tumbuhan, mendengarkan burung, dan belajar merawat sumber air."
+      },
+      "coordinates": {
+        "latitude": -0.96,
+        "longitude": 131.52
+      },
+      "biodiversity": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Life around the village",
+            "id": "Kehidupan di sekitar kampung"
+          },
+          "description": {
+            "en": "Explore the plants, habitats, and wildlife that connect this community with its surroundings.",
+            "id": "Kenali tumbuhan, habitat, dan satwa yang menghubungkan masyarakat dengan lingkungannya."
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations",
+          "scientificName": ""
+        }
+      ],
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "bukit",
+      "slug": "bukit",
+      "hero": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=80",
+      "name": "Kampung Bukit",
+      "intro": {
+        "en": "Meet the people, landscapes, and everyday life of Kampung Bukit.",
+        "id": "Cerita tumbuh di setiap sudut kebun."
+      },
+      "links": [],
+      "access": [],
+      "groups": [
+        {
+          "name": "Kelompok Masyarakat Kampung Bukit",
+          "type": {
+            "en": "Community livelihood group",
+            "id": "Kelompok usaha masyarakat"
+          },
+          "description": {
+            "en": "Working together through local knowledge, shared learning, and care for nature.",
+            "id": "Bekerja bersama melalui pengetahuan lokal, pembelajaran, dan kepedulian terhadap alam."
+          }
+        }
+      ],
+      "island": "Papua",
+      "region": "Tambrauw",
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Landscapes and village life",
+            "id": "Bentang alam dan kehidupan kampung"
+          },
+          "inaturalistUrl": ""
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Explore the diversity of nature",
+            "id": "Jelajahi keragaman alam"
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations"
+        }
+      ],
+      "tourism": [],
+      "contacts": [
+        {
+          "name": "Yohana Permata",
+          "role": {
+            "en": "Village coordinator",
+            "id": "Koordinator kampung"
+          },
+          "email": "bukit@example.com",
+          "phone": "+62 000 0000 0000"
+        }
+      ],
+      "products": [
+        {
+          "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1000&q=80",
+          "title": {
+            "en": "Agroforestry coffee",
+            "id": "Kopi agroforestri"
+          },
+          "description": {
+            "en": "Made and managed by community producers. Contact the village team for availability and ordering.",
+            "id": "Kopi dari kebun campuran, dipilah dan diolah kelompok tani. Tersedia dalam kemasan biji sangrai 200 gram untuk dinikmati di rumah atau sebagai buah tangan."
+          },
+          "availability": {
+            "en": "Contact the producer for the latest harvest.",
+            "id": "Hubungi produsen untuk ketersediaan panen terbaru."
+          },
+          "environmentalBenefit": {
+            "en": "Local production that values natural resources and community livelihoods.",
+            "id": "Produksi lokal yang menghargai sumber daya alam dan penghidupan masyarakat."
+          }
+        }
+      ],
+      "narrative": {
+        "en": "Discover the stories and local knowledge that shape life in Kampung Bukit. Community groups bring people together to care for their surroundings, share skills, and develop environmentally responsible livelihoods.",
+        "id": "Kebun campuran tumbuh di lereng yang sejuk. Kelompok tani merawat tanaman pangan dan pohon peneduh, sambil berbagi cerita tentang musim panen dan cara mengolah hasil kebun."
+      },
+      "coordinates": {
+        "latitude": -0.61,
+        "longitude": 132.49
+      },
+      "biodiversity": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Life around the village",
+            "id": "Kehidupan di sekitar kampung"
+          },
+          "description": {
+            "en": "Explore the plants, habitats, and wildlife that connect this community with its surroundings.",
+            "id": "Kenali tumbuhan, habitat, dan satwa yang menghubungkan masyarakat dengan lingkungannya."
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations",
+          "scientificName": ""
+        }
+      ],
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "mangrove",
+      "slug": "mangrove",
+      "hero": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=80",
+      "name": "Kampung Mangrove",
+      "intro": {
+        "en": "Meet the people, landscapes, and everyday life of Kampung Mangrove.",
+        "id": "Akar yang menjaga tepian, masyarakat yang menjaga kehidupan."
+      },
+      "links": [],
+      "access": [],
+      "groups": [
+        {
+          "name": "Kelompok Masyarakat Kampung Mangrove",
+          "type": {
+            "en": "Community livelihood group",
+            "id": "Kelompok usaha masyarakat"
+          },
+          "description": {
+            "en": "Working together through local knowledge, shared learning, and care for nature.",
+            "id": "Bekerja bersama melalui pengetahuan lokal, pembelajaran, dan kepedulian terhadap alam."
+          }
+        }
+      ],
+      "island": "Papua",
+      "region": "Sorong Selatan",
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Landscapes and village life",
+            "id": "Bentang alam dan kehidupan kampung"
+          },
+          "inaturalistUrl": ""
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Explore the diversity of nature",
+            "id": "Jelajahi keragaman alam"
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations"
+        }
+      ],
+      "tourism": [
+        {
+          "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "A journey with the community",
+            "id": "Susur sungai mangrove"
+          },
+          "budget": {
+            "en": "Budget depends on group size, transport, and length of stay.",
+            "id": "Biaya mengikuti jumlah peserta, transportasi, dan lama kunjungan."
+          },
+          "amenities": {
+            "en": "Local guide and shared rest area.",
+            "id": "Pemandu lokal dan tempat istirahat bersama."
+          },
+          "transport": {
+            "en": "Arrange your transfer with the village team before travelling.",
+            "id": "Atur transfer bersama pengelola sebelum berangkat."
+          },
+          "cashAdvice": {
+            "en": "Bring enough Indonesian rupiah in small denominations.",
+            "id": "Siapkan uang tunai rupiah dalam pecahan kecil."
+          },
+          "description": {
+            "en": "Plan a visit with the village team and discover local landscapes and everyday life.",
+            "id": "Perahu kecil membawa pengunjung menyusuri muara. Warga memperkenalkan vegetasi pesisir, kegiatan nelayan, dan kebun bibit mangrove."
+          },
+          "accommodation": {
+            "en": "Ask the village team about available homestays.",
+            "id": "Tanyakan ketersediaan homestay kepada pengelola."
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Samuel Wijaya",
+          "role": {
+            "en": "Village coordinator",
+            "id": "Koordinator kampung"
+          },
+          "email": "mangrove@example.com",
+          "phone": "+62 000 0000 0000"
+        }
+      ],
+      "products": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Village sago",
+            "id": "Sagu kampung"
+          },
+          "description": {
+            "en": "Made and managed by community producers. Contact the village team for availability and ordering.",
+            "id": "Sagu diolah bersama kelompok warga dan dikemas untuk kebutuhan dapur. Cocok sebagai bahan papeda, kue, dan hidangan pangan lokal."
+          },
+          "availability": {
+            "en": "Contact the producer for the latest harvest.",
+            "id": "Hubungi produsen untuk ketersediaan panen terbaru."
+          },
+          "environmentalBenefit": {
+            "en": "Local production that values natural resources and community livelihoods.",
+            "id": "Produksi lokal yang menghargai sumber daya alam dan penghidupan masyarakat."
+          }
+        }
+      ],
+      "narrative": {
+        "en": "Discover the stories and local knowledge that shape life in Kampung Mangrove. Community groups bring people together to care for their surroundings, share skills, and develop environmentally responsible livelihoods.",
+        "id": "Perjalanan sungai membuka pemandangan hutan mangrove dan rumah di tepian air. Warga mengembangkan pembibitan, olahan sagu, dan tur perahu yang memperkenalkan ekosistem muara."
+      },
+      "coordinates": {
+        "latitude": -1.68,
+        "longitude": 132.03
+      },
+      "biodiversity": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Life around the village",
+            "id": "Kehidupan di sekitar kampung"
+          },
+          "description": {
+            "en": "Explore the plants, habitats, and wildlife that connect this community with its surroundings.",
+            "id": "Kenali tumbuhan, habitat, dan satwa yang menghubungkan masyarakat dengan lingkungannya."
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations",
+          "scientificName": ""
+        }
+      ],
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "teluk",
+      "slug": "teluk",
+      "hero": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1800&q=85",
+      "name": "Kampung Teluk",
+      "intro": {
+        "en": "Meet the people, landscapes, and everyday life of Kampung Teluk.",
+        "id": "Perairan teduh, sambutan yang hangat."
+      },
+      "links": [],
+      "access": [],
+      "groups": [
+        {
+          "name": "Kelompok Masyarakat Kampung Teluk",
+          "type": {
+            "en": "Community livelihood group",
+            "id": "Kelompok usaha masyarakat"
+          },
+          "description": {
+            "en": "Working together through local knowledge, shared learning, and care for nature.",
+            "id": "Bekerja bersama melalui pengetahuan lokal, pembelajaran, dan kepedulian terhadap alam."
+          }
+        }
+      ],
+      "island": "Waigeo",
+      "region": "Raja Ampat",
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1800&q=85",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Landscapes and village life",
+            "id": "Bentang alam dan kehidupan kampung"
+          },
+          "inaturalistUrl": ""
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Explore the diversity of nature",
+            "id": "Jelajahi keragaman alam"
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations"
+        }
+      ],
+      "tourism": [
+        {
+          "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1800&q=85",
+          "title": {
+            "en": "A journey with the community",
+            "id": "Jelajah teluk dengan perahu"
+          },
+          "budget": {
+            "en": "Budget depends on group size, transport, and length of stay.",
+            "id": "Biaya mengikuti jumlah peserta, transportasi, dan lama kunjungan."
+          },
+          "amenities": {
+            "en": "Local guide and shared rest area.",
+            "id": "Pemandu lokal dan tempat istirahat bersama."
+          },
+          "transport": {
+            "en": "Arrange your transfer with the village team before travelling.",
+            "id": "Atur transfer bersama pengelola sebelum berangkat."
+          },
+          "cashAdvice": {
+            "en": "Bring enough Indonesian rupiah in small denominations.",
+            "id": "Siapkan uang tunai rupiah dalam pecahan kecil."
+          },
+          "description": {
+            "en": "Plan a visit with the village team and discover local landscapes and everyday life.",
+            "id": "Jelajahi tepian teluk bersama awak perahu kampung. Singgah di pantai yang tenang dan kenali kebiasaan masyarakat menjaga perairan."
+          },
+          "accommodation": {
+            "en": "Ask the village team about available homestays.",
+            "id": "Tanyakan ketersediaan homestay kepada pengelola."
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "name": "Lina Maharani",
+          "role": {
+            "en": "Village coordinator",
+            "id": "Koordinator kampung"
+          },
+          "email": "teluk@example.com",
+          "phone": "+62 000 0000 0000"
+        }
+      ],
+      "products": [],
+      "narrative": {
+        "en": "Discover the stories and local knowledge that shape life in Kampung Teluk. Community groups bring people together to care for their surroundings, share skills, and develop environmentally responsible livelihoods.",
+        "id": "Teluk menjadi tempat bertemu nelayan, perajin, dan pengunjung. Aktivitas kampung mengikuti irama pasang surut, dari menyiapkan perahu hingga berbagi hidangan hasil laut."
+      },
+      "coordinates": {
+        "latitude": -0.26,
+        "longitude": 130.95
+      },
+      "biodiversity": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Life around the village",
+            "id": "Kehidupan di sekitar kampung"
+          },
+          "description": {
+            "en": "Explore the plants, habitats, and wildlife that connect this community with its surroundings.",
+            "id": "Kenali tumbuhan, habitat, dan satwa yang menghubungkan masyarakat dengan lingkungannya."
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations",
+          "scientificName": ""
+        }
+      ],
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "lembah",
+      "slug": "lembah",
+      "hero": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=80",
+      "name": "Kampung Lembah",
+      "intro": {
+        "en": "Meet the people, landscapes, and everyday life of Kampung Lembah.",
+        "id": "Dari kebun keluarga, tumbuh kebersamaan."
+      },
+      "links": [],
+      "access": [],
+      "groups": [
+        {
+          "name": "Kelompok Masyarakat Kampung Lembah",
+          "type": {
+            "en": "Community livelihood group",
+            "id": "Kelompok usaha masyarakat"
+          },
+          "description": {
+            "en": "Working together through local knowledge, shared learning, and care for nature.",
+            "id": "Bekerja bersama melalui pengetahuan lokal, pembelajaran, dan kepedulian terhadap alam."
+          }
+        }
+      ],
+      "island": "Papua",
+      "region": "Kabupaten Sorong",
+      "gallery": [
+        {
+          "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Landscapes and village life",
+            "id": "Bentang alam dan kehidupan kampung"
+          },
+          "inaturalistUrl": ""
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "credit": "Unsplash",
+          "caption": {
+            "en": "Explore the diversity of nature",
+            "id": "Jelajahi keragaman alam"
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations"
+        }
+      ],
+      "tourism": [],
+      "contacts": [
+        {
+          "name": "Markus Santosa",
+          "role": {
+            "en": "Village coordinator",
+            "id": "Koordinator kampung"
+          },
+          "email": "lembah@example.com",
+          "phone": "+62 000 0000 0000"
+        }
+      ],
+      "products": [
+        {
+          "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Garden harvest",
+            "id": "Paket hasil kebun"
+          },
+          "description": {
+            "en": "Made and managed by community producers. Contact the village team for availability and ordering.",
+            "id": "Paket sayur dan umbi mengikuti panen kebun keluarga. Pengelola menghubungkan pembeli dengan petani agar hasil kebun dinikmati dalam kondisi segar."
+          },
+          "availability": {
+            "en": "Contact the producer for the latest harvest.",
+            "id": "Hubungi produsen untuk ketersediaan panen terbaru."
+          },
+          "environmentalBenefit": {
+            "en": "Local production that values natural resources and community livelihoods.",
+            "id": "Produksi lokal yang menghargai sumber daya alam dan penghidupan masyarakat."
+          }
+        }
+      ],
+      "narrative": {
+        "en": "Discover the stories and local knowledge that shape life in Kampung Lembah. Community groups bring people together to care for their surroundings, share skills, and develop environmentally responsible livelihoods.",
+        "id": "Hamparan kebun dan aliran air membentuk keseharian kampung. Masyarakat mengolah pangan lokal, membudidayakan bibit, dan membuka ruang belajar pertanian bagi generasi muda."
+      },
+      "coordinates": {
+        "latitude": -1.15,
+        "longitude": 131.72
+      },
+      "biodiversity": [
+        {
+          "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+          "title": {
+            "en": "Life around the village",
+            "id": "Kehidupan di sekitar kampung"
+          },
+          "description": {
+            "en": "Explore the plants, habitats, and wildlife that connect this community with its surroundings.",
+            "id": "Kenali tumbuhan, habitat, dan satwa yang menghubungkan masyarakat dengan lingkungannya."
+          },
+          "inaturalistUrl": "https://www.inaturalist.org/observations",
+          "scientificName": ""
+        }
+      ],
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    }
+  ],
+  "stories": [
+    {
+      "id": "hutan",
+      "villageId": "rimba",
+      "body": {
+        "en": "Community members share knowledge, work together, and celebrate the connections between people and nature. Follow their journey of learning and building environmentally responsible livelihoods.",
+        "id": "Warga berkumpul membersihkan jalur hutan dan merawat persemaian. Kegiatan dilanjutkan dengan berbagi pengetahuan tentang tanaman di sekitar kampung."
+      },
+      "date": "2026-10-10",
+      "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+      "title": {
+        "en": "Caring for forests, sustaining life",
+        "id": "Merawat hutan, merawat kehidupan bersama"
+      },
+      "category": "community",
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "laut",
+      "villageId": "pesisir",
+      "body": {
+        "en": "Community members share knowledge, work together, and celebrate the connections between people and nature. Follow their journey of learning and building environmentally responsible livelihoods.",
+        "id": "Pagi dimulai dari dermaga. Di antara persiapan melaut, warga bercerita tentang musim, kerja bersama, dan hubungan mereka dengan pantai."
+      },
+      "date": "2026-10-11",
+      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=80",
+      "title": {
+        "en": "Learning from coastal life",
+        "id": "Belajar dari kehidupan di pesisir"
+      },
+      "category": "biodiversity",
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "kebun",
+      "villageId": "bukit",
+      "body": {
+        "en": "Community members share knowledge, work together, and celebrate the connections between people and nature. Follow their journey of learning and building environmentally responsible livelihoods.",
+        "id": "Kelompok tani berbagi cara merawat kebun campuran dan memilah hasil panen. Pertemuan menjadi ruang belajar dan menyusun jadwal pengolahan kopi bersama."
+      },
+      "date": "2026-10-12",
+      "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1000&q=80",
+      "title": {
+        "en": "New hopes from community gardens",
+        "id": "Dari kebun kecil, tumbuh harapan baru"
+      },
+      "category": "community",
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "akar",
+      "villageId": "mangrove",
+      "body": {
+        "en": "Community members share knowledge, work together, and celebrate the connections between people and nature. Follow their journey of learning and building environmentally responsible livelihoods.",
+        "id": "Kelompok pemuda menata bibit mangrove dan mencatat pertumbuhannya. Anak-anak turut belajar merawat bibit sebelum penanaman di lokasi pilihan warga."
+      },
+      "date": "2026-10-13",
+      "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1100&q=80",
+      "title": {
+        "en": "Growing roots for the future",
+        "id": "Menanam akar untuk masa depan pesisir"
+      },
+      "category": "community",
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "perajin",
+      "villageId": "teluk",
+      "body": {
+        "en": "Community members share knowledge, work together, and celebrate the connections between people and nature. Follow their journey of learning and building environmentally responsible livelihoods.",
+        "id": "Di teras rumah, serat alam dianyam menjadi wadah dan tas. Para perajin berbagi pola dan mengajarkan keterampilan kepada generasi berikutnya."
+      },
+      "date": "2026-10-14",
+      "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1800&q=85",
+      "title": {
+        "en": "Stories from the hands of local makers",
+        "id": "Cerita dari tangan para perajin teluk"
+      },
+      "category": "biodiversity",
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    },
+    {
+      "id": "panen",
+      "villageId": "lembah",
+      "body": {
+        "en": "Community members share knowledge, work together, and celebrate the connections between people and nature. Follow their journey of learning and building environmentally responsible livelihoods.",
+        "id": "Panen menjadi waktu bertemu keluarga dan tetangga. Hasil kebun dikumpulkan dan disiapkan untuk pasar, sementara sebagian menjadi hidangan bersama."
+      },
+      "date": "2026-10-15",
+      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=80",
+      "title": {
+        "en": "Harvesting together",
+        "id": "Panen bersama di Kampung Lembah"
+      },
+      "category": "community",
+      "updatedAt": "2026-11-08T02:42:57.810Z"
+    }
+  ],
+  "about": {
+    "hope": {
+      "en": "More understanding, stronger communities, and nature that flourishes.",
+      "id": "Lebih banyak pemahaman, masyarakat yang kuat, dan alam yang lestari."
+    },
+    "vision": {
+      "en": "Thriving communities living in harmony with nature.",
+      "id": "Masyarakat yang tumbuh selaras dengan alam."
+    },
+    "mission": {
+      "en": "Connect village knowledge, responsible livelihoods, biodiversity, and meaningful journeys.",
+      "id": "Menghubungkan pengetahuan kampung, penghidupan ramah lingkungan, biodiversitas, dan perjalanan yang bermakna."
+    },
+    "purpose": {
+      "en": "A shared space for the people, nature, and stories of Southwest Papua.",
+      "id": "Ruang bersama untuk masyarakat, alam, dan cerita Papua Barat Daya."
+    }
+  }
+}

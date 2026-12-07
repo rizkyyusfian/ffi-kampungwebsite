@@ -1,33 +1,21 @@
-# Jelajah Kampung
+# Jelajah Kampung — website publik
 
-Prototipe frontend interaktif untuk tinjauan klien. Bahasa Indonesia; konten menggunakan data dummy tanpa penanda demo di antarmuka sesuai arahan klien. Nama kampung, penduduk, pengelola, serta narasi adalah fiktif; koordinat adalah titik perkiraan regional, bukan hasil survei. Foto Unsplash hanya ilustrasi, bukan dokumentasi lokasi.
+Website publik React/Vite terpisah dari Content Studio Next.js di ../ffi-kampungwebsite-cms.
 
-## Jalankan
+## Menjalankan
 
-```sh
-npm install
-npm run dev
-```
-
-Buka alamat localhost yang ditampilkan Vite. Build: `npm run build`. Pratinjau build: `npm run preview`.
+npm install lalu npm run dev. Buka http://localhost:5173. Set VITE_CMS_URL=http://localhost:3000 di .env.local untuk membaca konten published dari CMS. Bila variabel tidak diatur, aplikasi memakai public/demo-content.json sebagai snapshot presentasi mandiri. API yang dikonfigurasi namun gagal akan menampilkan pesan gagal dan tombol coba lagi, bukan mengganti diam-diam dengan konten lama.
 
 ## Cakupan
 
-- Beranda, daftar dan profil kampung, biodiversitas, wisata, produk, cerita/kegiatan, tentang program.
-- Filter kategori/wilayah, pencarian, peta Leaflet, detail terkait, galeri, dan dialog kontak.
-- Navigasi hash mendukung refresh dan tombol kembali browser tanpa konfigurasi server tambahan.
-- React, Vite, Motion, Lucide, dan Leaflet. Tidak ada backend, admin, transaksi, pengiriman pesan, atau pengaduan aktif.
-- Foto Unsplash, Google Fonts, dan peta OpenStreetMap memerlukan internet. Daftar kampung tetap tersedia apabila tile peta gagal dimuat.
+English sebagai bahasa awal, Indonesia sebagai pilihan. Navigasi: Villages, Map, Stories, About. Kampung menjadi pusat narasi: kelompok, biodiversitas, produk opsional, wisata opsional, galeri, kontak, akses perjalanan, dan tautan eksternal. Bagian kosong disembunyikan. Konten CMS harus berupa teks, bukan HTML.
 
-Terdapat 6 entri per kategori. Fokus wilayah: Kabupaten Sorong, Raja Ampat, Tambrauw, dan Sorong Selatan. Kontak memakai domain example.com dan nomor nonoperasional. Referensi administratif: https://papuabaratdayaprov.go.id/page/59/index.html.
+Pencarian teks tersedia pada daftar dan dalam kampung. Cerita memiliki pencarian, kampung, tanggal, bulan, dan tahun. Pengaturan ukuran teks, font, dan tema disimpan pada perangkat pengguna.
 
-Konten contoh terpusat di `src/data.js`. Warna, tata letak, dan breakpoint ada di `src/styles.css`. Sebelum publikasi, ganti materi contoh, verifikasi data, persetujuan kontak, dan hak penggunaan dokumentasi resmi. Halaman saat ini memakai `noindex`.
+Peta Leaflet memakai OpenStreetMap. Tombol lokasi meminta izin browser; posisi hanya dipakai di browser untuk jarak garis lurus dan tidak disimpan ke CMS. Garis putus-putus bukan rute perjalanan. Akses lintas pulau perlu jadwal dan jalur terverifikasi dari pengelola. Rute jalan otomatis belum diintegrasikan.
 
-## Verifikasi
+Data presentasi enam kampung bersifat fiktif. Data 26 kampung FFI belum diimpor. Foto Unsplash ilustratif. Jangan gunakan koordinat presentasi untuk perjalanan nyata.
 
-```sh
-npm run build
-npx playwright test
-```
+## Pemeriksaan
 
-Pengujian browser membutuhkan Chromium Playwright (`npx playwright install chromium`).
+npm run build dan npx playwright test. Tes integrasi memerlukan CMS lokal berisi data presentasi. Tidak ada kredensial database pada frontend. Upload foto belum disediakan; editor CMS menggunakan URL media.

@@ -10,6 +10,7 @@ PRODUCT.md
 DESIGN.md
 .DS_Store
 /artifacts/
+/output/
 /uploads/
 /docs/
 *.xlsx

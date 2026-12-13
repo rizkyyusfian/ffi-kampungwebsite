@@ -16,8 +16,15 @@ import {
 } from "lucide-react";
 import "./styles.css";
 import VillageGallery from "./VillageGallery";
+import RichText from "./RichText";
+import { storyCategories, travelModes } from "./content-labels";
 const MapExplorer = lazy(() => import("./MapExplorer"));
-const API = import.meta.env.VITE_CMS_URL;
+const API = (import.meta.env.VITE_CMS_URL || "http://localhost:3000").replace(/\/+$/, "");
+const emptyVillages = [];
+
+function currentPath() {
+  return location.hash.slice(1) || "/";
+}
 function text(value, lang) {
   return typeof value === "string"
     ? value
@@ -42,7 +49,7 @@ function Brand() {
   );
 }
 function Photo({ src, alt, ...rest }) {
-  return <img src={src} alt={alt} {...rest} />;
+  return src ? <img src={src} alt={alt} {...rest} /> : null;
 }
 function Button({ to, children }) {
   return (
@@ -79,7 +86,7 @@ function App() {
       return defaults;
     }
   });
-  const [path, setPath] = useState(() => location.hash.slice(1) || "/");
+  const [path, setPath] = useState(currentPath);
   const [menu, setMenu] = useState(false),
     [access, setAccess] = useState(false);
   const main = useRef(null);
@@ -87,7 +94,7 @@ function App() {
   const tx = (v) => text(v, lang);
   useEffect(() => {
     const controller = new AbortController();
-    fetch(API ? API + "/api/v1/content" : "/demo-content.json", {
+    fetch(API + "/api/v1/content", {
       signal: controller.signal,
     })
       .then((r) => {
@@ -110,7 +117,7 @@ function App() {
   }, []);
   useEffect(() => {
     const change = () => {
-      setPath(location.hash.slice(1) || "/");
+      setPath(currentPath());
       setMenu(false);
       window.scrollTo(0, 0);
       requestAnimationFrame(() => main.current?.focus({ preventScroll: true }));
@@ -142,7 +149,7 @@ function App() {
       localStorage.setItem("ffi-accessibility", JSON.stringify(prefs));
     } catch {}
   }, [prefs]);
-  const villages = content?.villages || [],
+  const villages = content?.villages || emptyVillages,
     stories = content?.stories || [];
   const nav = [
     [t("Villages", "Kampung"), "/kampung"],
@@ -150,7 +157,8 @@ function App() {
     [t("Stories", "Cerita"), "/berita"],
     [t("About", "Tentang"), "/tentang"],
   ];
-  let page = !content ? (
+  const isMap = path === "/peta" || path.startsWith("/peta/");
+  let page = !content && !isMap ? (
     <section className="section empty-state">
       <h1>
         {error
@@ -175,7 +183,7 @@ function App() {
       t={t}
       tx={tx}
     />
-  ) : path === "/peta" ? (
+  ) : isMap ? (
     <section className="section map-page">
       <div className="page-intro">
         <h1>{t("Find your starting point.", "Temukan titik awalmu.")}</h1>
@@ -186,8 +194,14 @@ function App() {
           )}
         </p>
       </div>
+      {error && <p role="status">{t("Village profiles could not be loaded.", "Profil kampung gagal dimuat.")}</p>}
       <Suspense fallback={<p>{t("Loading map…", "Memuat peta…")}</p>}>
-        <MapExplorer villages={villages} lang={lang} />
+        <MapExplorer
+          key={path}
+          villages={villages}
+          lang={lang}
+          initialSlug={path.split("/")[2]}
+        />
       </Suspense>
     </section>
   ) : path === "/berita" ? (
@@ -217,7 +231,7 @@ function App() {
           content.about && tx(content.about[key]) ? (
             <section key={key}>
               <h2>{label}</h2>
-              <p>{tx(content.about[key])}</p>
+              <RichText value={tx(content.about[key])} />
             </section>
           ) : null,
         )}
@@ -325,7 +339,7 @@ function App() {
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Jelajah Kampung</span>
-          <span>{t("Photography", "Fotografi")} · Unsplash</span>
+          <a className="mryy-credit" href="https://rizkyyusfian.tech">© MRYY 2026</a>
         </div>
       </footer>
       <button
@@ -373,7 +387,7 @@ function StoryCard({ s, villages, tx }) {
         <Photo src={s.image} alt={tx(s.title)} loading="lazy" />
       </div>
       <small>
-        {v?.name} · {s.date}
+        {[v?.name, tx(storyCategories[s.category]), s.date].filter(Boolean).join(" · ")}
       </small>
       <h3>{tx(s.title)}</h3>
     </a>
@@ -381,7 +395,9 @@ function StoryCard({ s, villages, tx }) {
 }
 function Home({ villages, stories, t, tx }) {
   const [slide, setSlide] = useState(0);
-  const v = villages[slide % villages.length];
+  const withPhotos = villages.filter((village) => village.hero);
+  const slides = withPhotos.length ? withPhotos : villages;
+  const v = slides[slide % slides.length];
   if (!v)
     return (
       <section className="section">
@@ -428,26 +444,26 @@ function Home({ villages, stories, t, tx }) {
               </strong>
             </span>
           </a>
-          <div className="hero-pagination">
+          {slides.length > 1 && <div className="hero-pagination">
             <span>
               {String(slide + 1).padStart(2, "0")} /{" "}
-              {String(villages.length).padStart(2, "0")}
+              {String(slides.length).padStart(2, "0")}
             </span>
             <button
               aria-label={t("Previous village", "Kampung sebelumnya")}
               onClick={() =>
-                setSlide((slide + villages.length - 1) % villages.length)
+                setSlide((slide + slides.length - 1) % slides.length)
               }
             >
               <ChevronLeft />
             </button>
             <button
               aria-label={t("Next village", "Kampung berikutnya")}
-              onClick={() => setSlide((slide + 1) % villages.length)}
+              onClick={() => setSlide((slide + 1) % slides.length)}
             >
               <ChevronRight />
             </button>
-          </div>
+          </div>}
         </div>
       </section>
       <section className="section intro-section">
@@ -480,7 +496,7 @@ function Home({ villages, stories, t, tx }) {
           </a>
         </div>
         <div className="village-grid">
-          {villages.slice(0, 3).map((v) => (
+          {slides.slice(0, 3).map((v) => (
             <VillageCard key={v.id} v={v} tx={tx} />
           ))}
         </div>
@@ -498,7 +514,7 @@ function Home({ villages, stories, t, tx }) {
           </Button>
         </div>
       </section>
-      <section className="section news-section">
+      {stories.length > 0 && <section className="section news-section">
         <div className="section-heading">
           <h2>{t("Stories from the villages.", "Cerita dari kampung.")}</h2>
           <a className="text-link" href="#/berita">
@@ -511,7 +527,7 @@ function Home({ villages, stories, t, tx }) {
             <StoryCard key={s.id} s={s} villages={villages} tx={tx} />
           ))}
         </div>
-      </section>
+      </section>}
     </>
   );
 }
@@ -644,7 +660,7 @@ function Village({ village: v, stories, t, tx }) {
         <Photo src={v.hero} alt={v.name} />
         <div className="detail-hero-text">
           <span>
-            {v.region} · {v.island}
+            {[v.region, v.island].filter(Boolean).join(" · ")}
           </span>
           <h1>{v.name}</h1>
           <p>{tx(v.intro)}</p>
@@ -729,18 +745,18 @@ function Village({ village: v, stories, t, tx }) {
               {c.email && <a href={"mailto:" + c.email}>{c.email}</a>}
             </div>
           ))}
-          <Button to="/peta">{t("Find the village", "Temukan kampung")}</Button>
+          <Button to={"/peta/" + v.slug}>{t("Find the village", "Temukan kampung")}</Button>
           {v.access?.length > 0 && (
             <section>
               <h3>{t("Getting here", "Akses perjalanan")}</h3>
               {v.access.map((a, i) => (
                 <div className="route-step" key={i}>
                   <strong>
-                    {a.from} — {a.to}
+                    {[a.from, a.to].filter(Boolean).join(" — ")}
                   </strong>
                   <p>{tx(a.description)}</p>
                   <small>
-                    {tx(a.duration)} · {tx(a.cost)}
+                    {[tx(travelModes[a.mode]), tx(a.duration), tx(a.cost), a.operator, tx(a.schedule)].filter(Boolean).join(" · ")}
                   </small>
                 </div>
               ))}
@@ -902,13 +918,13 @@ function Story({ story: s, villages, t, tx }) {
         </a>
         <h1>{tx(s.title)}</h1>
         <p>
-          {s.date} · {v?.name}
+          {[s.date, v?.name, tx(storyCategories[s.category])].filter(Boolean).join(" · ")}
         </p>
       </section>
       <section className="section about-page">
         <Photo src={s.image} alt={tx(s.title)} />
         <div className="prose story-body">
-          <p>{tx(s.body)}</p>
+          <RichText value={tx(s.body)} />
         </div>
         {v && (
           <Button to={"/kampung/" + v.slug}>

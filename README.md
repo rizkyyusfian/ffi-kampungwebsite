@@ -4,7 +4,7 @@ Website publik React/Vite terpisah dari Content Studio Next.js di ../ffi-kampung
 
 ## Menjalankan
 
-npm install lalu npm run dev. Buka http://localhost:5173. Set VITE_CMS_URL=http://localhost:3000 di .env.local untuk membaca konten published dari CMS. Bila variabel tidak diatur, aplikasi memakai public/demo-content.json sebagai snapshot presentasi mandiri. API yang dikonfigurasi namun gagal akan menampilkan pesan gagal dan tombol coba lagi, bukan mengganti diam-diam dengan konten lama.
+npm install lalu npm run dev. Buka http://localhost:5173. Set VITE_CMS_URL=http://localhost:3000 di .env.local untuk membaca konten published dari CMS. Bila variabel tidak diatur, aplikasi memakai CMS lokal di port 3000. Profil tanpa koordinat tetap masuk daftar, dan peta hanya menempatkan pin pada koordinat valid.
 
 ## Cakupan
 
@@ -12,10 +12,8 @@ English sebagai bahasa awal, Indonesia sebagai pilihan. Navigasi: Villages, Map,
 
 Pencarian teks tersedia pada daftar dan dalam kampung. Cerita memiliki pencarian, kampung, tanggal, bulan, dan tahun. Pengaturan ukuran teks, font, dan tema disimpan pada perangkat pengguna.
 
-Peta Leaflet memakai OpenStreetMap. Tombol lokasi meminta izin browser; posisi hanya dipakai di browser untuk jarak garis lurus dan tidak disimpan ke CMS. Garis putus-putus bukan rute perjalanan. Akses lintas pulau perlu jadwal dan jalur terverifikasi dari pengelola. Rute jalan otomatis belum diintegrasikan.
-
-Data presentasi enam kampung bersifat fiktif. Data 26 kampung FFI belum diimpor. Foto Unsplash ilustratif. Jangan gunakan koordinat presentasi untuk perjalanan nyata.
+Peta Leaflet memakai OpenStreetMap. Tombol lokasi meminta izin browser untuk menghitung jarak garis lurus. Tombol Cari rute darat mengirim koordinat ke layanan OSRM FOSSGIS. Peta membaca titik dermaga, jadwal, operator, dan jejak laut terverifikasi dari segmen Akses perjalanan di CMS. Untuk satu transfer kapal, rute darat dapat dihitung sebelum dan sesudah penyeberangan. Jalur laut digambar jika jejak terverifikasi tersedia.
 
 ## Pemeriksaan
 
-npm run build dan npx playwright test. Tes integrasi memerlukan CMS lokal berisi data presentasi. Tidak ada kredensial database pada frontend. Upload foto belum disediakan; editor CMS menggunakan URL media.
+npm run build dan npx playwright test. Tes browser memakai fixture lokal di tests/fixtures. Database diakses melalui API CMS.

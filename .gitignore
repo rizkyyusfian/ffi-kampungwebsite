@@ -9,5 +9,9 @@ playwright/.cache/
 PRODUCT.md
 DESIGN.md
 .DS_Store
+/artifacts/
+/uploads/
+/docs/
+*.xlsx
 .env*
 !.env.example

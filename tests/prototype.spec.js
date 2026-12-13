@@ -1,4 +1,10 @@
+import { readFileSync } from "node:fs";
 import { test, expect } from "@playwright/test";
+
+const content = JSON.parse(readFileSync(new URL("./fixtures/content.json", import.meta.url), "utf8"));
+test.beforeEach(async ({ page }) => {
+  await page.route("**/api/v1/content", (route) => route.fulfill({ json: content }));
+});
 test("English first, Indonesian switch, and persistent reader settings", async ({
   page,
 }) => {

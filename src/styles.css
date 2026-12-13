@@ -286,6 +286,12 @@ header nav a[aria-current="page"] {
 .menu-toggle {
   display: none;
 }
+.content-placeholder {
+  min-height: 22rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
 .hero {
   height: min(730px, 74vw);
   min-height: 590px;

@@ -4,7 +4,7 @@ Website publik React/Vite terpisah dari Content Studio Next.js di ../ffi-kampung
 
 ## Menjalankan
 
-npm install lalu npm run dev. Buka http://localhost:5173. Set VITE_CMS_URL=http://localhost:3000 di .env.local untuk membaca konten published dari CMS. Bila variabel tidak diatur, aplikasi memakai CMS lokal di port 3000. Profil tanpa koordinat tetap masuk daftar, dan peta hanya menempatkan pin pada koordinat valid.
+npm install lalu npm run dev. Buka http://localhost:5173. Set VITE_CMS_URL=http://localhost:3000 di .env.local untuk membaca konten published dari CMS. Bila variabel tidak diatur, aplikasi memakai CMS lokal di port 3000. Di produksi, isi `VITE_CMS_URL` dengan URL HTTPS CMS sebelum build. Beranda tampil saat request berlangsung dan browser memakai salinan terakhir yang berumur maksimal lima menit selama CMS diperiksa ulang. Profil tanpa koordinat tetap masuk daftar, dan peta hanya menempatkan pin pada koordinat valid.
 
 ## Cakupan
 

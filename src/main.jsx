@@ -18,8 +18,9 @@ import "./styles.css";
 import VillageGallery from "./VillageGallery";
 import RichText from "./RichText";
 import { storyCategories, travelModes } from "./content-labels";
+import { loadPublicContent, readCachedContent } from "./public-content";
+
 const MapExplorer = lazy(() => import("./MapExplorer"));
-const API = (import.meta.env.VITE_CMS_URL || "http://localhost:3000").replace(/\/+$/, "");
 const emptyVillages = [];
 
 function currentPath() {
@@ -60,7 +61,7 @@ function Button({ to, children }) {
   );
 }
 function App() {
-  const [content, setContent] = useState(null),
+  const [content, setContent] = useState(readCachedContent),
     [error, setError] = useState(false);
   const [lang, setLang] = useState(() => {
     try {
@@ -94,22 +95,8 @@ function App() {
   const tx = (v) => text(v, lang);
   useEffect(() => {
     const controller = new AbortController();
-    fetch(API + "/api/v1/content", {
-      signal: controller.signal,
-    })
-      .then((r) => {
-        if (!r.ok) throw Error();
-        return r.json();
-      })
-      .then((v) => {
-        if (
-          v.schemaVersion !== 1 ||
-          !Array.isArray(v.villages) ||
-          !Array.isArray(v.stories)
-        )
-          throw Error();
-        setContent(v);
-      })
+    loadPublicContent(controller.signal)
+      .then(setContent)
       .catch((e) => {
         if (e.name !== "AbortError") setError(true);
       });
@@ -158,21 +145,19 @@ function App() {
     [t("About", "Tentang"), "/tentang"],
   ];
   const isMap = path === "/peta" || path.startsWith("/peta/");
-  let page = !content && !isMap ? (
-    <section className="section empty-state">
-      <h1>
-        {error
-          ? t("Content could not be loaded.", "Konten tidak dapat dimuat.")
-          : t("Opening your journey…", "Menyiapkan perjalanan…")}
-      </h1>
-      {error && (
-        <button className="button" onClick={() => location.reload()}>
-          {t("Try again", "Coba lagi")}
-        </button>
-      )}
+  let page = path === "/" ? (
+    <Home villages={villages} stories={stories} error={!content && error} t={t} tx={tx} />
+  ) : !content && !isMap ? (
+    <section className="section empty-state" aria-busy={!error}>
+      {error ? (
+        <>
+          <h1>{t("Content could not be loaded.", "Konten tidak dapat dimuat.")}</h1>
+          <button className="button" onClick={() => location.reload()}>
+            {t("Try again", "Coba lagi")}
+          </button>
+        </>
+      ) : <div className="content-placeholder" />}
     </section>
-  ) : path === "/" ? (
-    <Home villages={villages} stories={stories} t={t} tx={tx} />
   ) : path === "/kampung" ? (
     <VillageList villages={villages} stories={stories} t={t} tx={tx} />
   ) : path.startsWith("/kampung/") ? (
@@ -393,23 +378,19 @@ function StoryCard({ s, villages, tx }) {
     </a>
   );
 }
-function Home({ villages, stories, t, tx }) {
+function Home({ villages, stories, error, t, tx }) {
   const [slide, setSlide] = useState(0);
   const withPhotos = villages.filter((village) => village.hero);
   const slides = withPhotos.length ? withPhotos : villages;
   const v = slides[slide % slides.length];
-  if (!v)
-    return (
-      <section className="section">
-        <h1>{t("New stories are on their way.", "Cerita baru akan hadir.")}</h1>
-      </section>
-    );
   return (
     <>
       <section className="hero">
-        <div className="hero-photo">
-          <Photo src={v.hero} alt={v.name} fetchPriority="high" />
-        </div>
+        {v?.hero && (
+          <div className="hero-photo">
+            <Photo src={v.hero} alt={v.name} fetchPriority="high" />
+          </div>
+        )}
         <div className="hero-shade" />
         <div className="hero-content">
           <span className="hero-label">
@@ -433,7 +414,7 @@ function Home({ villages, stories, t, tx }) {
             {t("Explore the villages", "Jelajahi kampung")}
           </Button>
         </div>
-        <div className="hero-bottom">
+        {v && <div className="hero-bottom">
           <a className="hero-location" href={"#/kampung/" + v.slug}>
             <MapPin />
             <span>
@@ -464,8 +445,16 @@ function Home({ villages, stories, t, tx }) {
               <ChevronRight />
             </button>
           </div>}
-        </div>
+        </div>}
       </section>
+      {error && (
+        <section className="section" role="status">
+          <p>{t("Village content could not be loaded.", "Konten kampung tidak dapat dimuat.")}</p>
+          <button className="button" onClick={() => location.reload()}>
+            {t("Try again", "Coba lagi")}
+          </button>
+        </section>
+      )}
       <section className="section intro-section">
         <div>
           <span className="small-label">
@@ -487,7 +476,7 @@ function Home({ villages, stories, t, tx }) {
           )}
         </p>
       </section>
-      <section className="section village-section">
+      {slides.length > 0 && <section className="section village-section">
         <div className="section-heading">
           <h2>{t("Get to know the villages.", "Kenali kampungnya.")}</h2>
           <a className="text-link" href="#/kampung">
@@ -500,7 +489,7 @@ function Home({ villages, stories, t, tx }) {
             <VillageCard key={v.id} v={v} tx={tx} />
           ))}
         </div>
-      </section>
+      </section>}
       <section className="section map-section">
         <div className="section-heading">
           <h2>
